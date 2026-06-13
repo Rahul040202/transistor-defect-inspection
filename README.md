@@ -1,5 +1,7 @@
 # Transistor Defect Inspection
 
+[![CI](https://github.com/Rahul040202/transistor-defect-inspection/actions/workflows/ci.yml/badge.svg)](https://github.com/Rahul040202/transistor-defect-inspection/actions/workflows/ci.yml)
+
 A web-based anomaly detection application for transistor inspection using a PatchCore model with a `wide_resnet50_2` backbone. The project was built as an experiment to evaluate unsupervised visual anomaly detection on transistor images and to present the model output in a simple, inspectable UI.
 
 The application accepts a transistor image, runs PatchCore inference, and returns the predicted defect status along with visual explanations: anomaly heatmap, predicted mask, and highlighted defective region.
@@ -194,6 +196,16 @@ Open:
 ```text
 http://localhost:8000
 ```
+
+## Continuous Integration
+
+GitHub Actions runs the following checks on every push and pull request:
+
+- Python syntax validation.
+- Ruff linting for the application code.
+- Docker Compose configuration validation.
+
+The workflow is defined in [`.github/workflows/ci.yml`](.github/workflows/ci.yml).
 
 ## Implementation Notes
 
